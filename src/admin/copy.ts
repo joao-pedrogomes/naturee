@@ -62,6 +62,7 @@ export const copy = {
     viewPage: 'Ver página no site',
     markupHint: 'Use *itálico* e **negrito**. A quebra de linha vale só no computador; use || para uma quebra só no celular.',
     linkHint: 'Use /pagina, #whatsapp, #catalog ou um link https://',
+    emailHint: 'Escreva {email} onde deve aparecer o e-mail da empresa; o site usa o e-mail configurado em Configurações.',
     active: 'Página ativa',
     history: 'Histórico',
     historyEmpty: 'Nenhuma versão anterior.',

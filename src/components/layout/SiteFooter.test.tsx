@@ -26,7 +26,7 @@ describe('SiteFooter', () => {
     const quick = screen.getByRole('navigation', { name: 'Acesso rápido' })
     expect(quick.querySelectorAll('a')).toHaveLength(5)
     expect(screen.getByRole('link', { name: /99196 3383/ })).toHaveAttribute('href', 'https://wa.me/5548991963383')
-    expect(screen.getByRole('link', { name: /natureealimentos/ })).toHaveAttribute('href', 'https://www.instagram.com/natureealimentos')
+    expect(screen.getByRole('link', { name: /natureealimentos$/ })).toHaveAttribute('href', 'https://www.instagram.com/natureealimentos')
     expect(screen.getByText('Atendemos o litoral catarinense, de Itajaí a Araranguá.')).toBeInTheDocument()
   })
 

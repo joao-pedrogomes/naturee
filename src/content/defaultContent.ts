@@ -100,7 +100,7 @@ export const defaultContent: SiteContent = {
     whatsappLabel: '48 99196 3383',
     formWhatsapp: '48 99196 3383',
     whatsappCta: 'Fale com a Naturee',
-    email: 'contato@natureefoodhub.com.br',
+    email: 'natureealimentos@gmail.com',
     instagram: 'natureealimentos',
     instagramUrl: 'https://www.instagram.com/natureealimentos',
     regionLine: 'Atendemos o litoral catarinense,\nde Itajaí a Araranguá.',
@@ -434,13 +434,13 @@ export const defaultContent: SiteContent = {
         description: 'Saiba quais dados pessoais a Naturee Food Hub coleta pelo site, para que os usa e quais são os seus direitos pela LGPD.',
       },
       title: 'Política de Privacidade',
-      updated: 'Última atualização: 22 de novembro de 2026',
+      updated: 'Última atualização: 9 de dezembro de 2026',
       intro:
         'Esta política explica, de forma simples, quais dados pessoais a Naturee Food Hub coleta quando você usa este site, para que os usamos e quais são os seus direitos, conforme a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).',
       sections: [
         {
           title: 'Quem é o responsável',
-          text: 'O responsável pelo tratamento dos seus dados é a Naturee Food Hub, distribuidora de produtos especiais com sede em São José (SC). Os dados da empresa estão no rodapé do site. Para qualquer assunto sobre privacidade, fale conosco pelo e-mail contato@natureefoodhub.com.br.',
+          text: 'O responsável pelo tratamento dos seus dados é a Naturee Food Hub, distribuidora de produtos especiais com sede em São José (SC). Os dados da empresa estão no rodapé do site. Para qualquer assunto sobre privacidade, fale conosco pelo e-mail {email}.',
           items: [],
         },
         {
@@ -500,7 +500,7 @@ export const defaultContent: SiteContent = {
         },
         {
           title: 'Como exercer seus direitos',
-          text: 'Envie um e-mail para contato@natureefoodhub.com.br informando seu nome e o e-mail usado no formulário. Respondemos o mais rápido possível. Você também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD).',
+          text: 'Envie um e-mail para {email} informando seu nome e o e-mail usado no formulário. Respondemos o mais rápido possível. Você também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD).',
           items: [],
         },
         {

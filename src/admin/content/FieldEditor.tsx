@@ -26,6 +26,7 @@ function isRestoring(draft: ContentChange | undefined): boolean {
 function hintFor(path: string): string | undefined {
   if (path.endsWith('.title')) return copy.content.markupHint
   if (path.endsWith('.href') || path.endsWith('Url')) return copy.content.linkHint
+  if (path.startsWith('pages.privacy.sections.') || path === 'pages.privacy.intro') return copy.content.emailHint
   return undefined
 }
 
