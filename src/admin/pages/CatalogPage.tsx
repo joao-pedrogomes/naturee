@@ -8,7 +8,7 @@ import AdminTitle from '@/admin/ui/AdminTitle'
 import Notice from '@/admin/ui/Notice'
 
 const CATALOG_PATH = 'site.catalogPdfUrl'
-const ORIGINAL_URL = '/catalogoNaturee.pdf'
+const ORIGINAL_URL = '/catalogo-digital-interativo-naturee-food-hub.pdf'
 
 function uploadProblem(failure: unknown): string {
   if (failure instanceof ApiError && failure.status === 413) return copy.catalog.tooLarge

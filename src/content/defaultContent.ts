@@ -110,7 +110,7 @@ export const defaultContent: SiteContent = {
     legalAddress: 'Rua Manoel Loureiro, 1112, Barreiros, São José/SC, CEP 88117-330',
     creditName: 'Kubo',
     creditWhatsapp: '55 17 99739-0544',
-    catalogPdfUrl: '/catalogoNaturee.pdf',
+    catalogPdfUrl: '/catalogo-digital-interativo-naturee-food-hub.pdf',
     url: 'https://natureefoodhub.com.br',
     ogImage: '/ogDefault.jpg',
   },

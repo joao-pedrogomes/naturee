@@ -146,7 +146,7 @@ export const copy = {
     limit: (size: string) => `Somente PDF, até ${size}.`,
     current: 'Em uso nos botões do site',
     original: 'Catálogo original do site',
-    originalName: 'catalogoNaturee.pdf',
+    originalName: 'catalogo-digital-interativo-naturee-food-hub.pdf',
     useAll: 'Usar nos botões do site',
     open: 'Abrir',
     copyLink: 'Copiar link',
